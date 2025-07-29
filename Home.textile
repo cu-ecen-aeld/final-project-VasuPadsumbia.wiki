@@ -1,7 +1,7 @@
 <html>
 <body>
 <!--StartFragment--><h1 data-section-id="miwdqw" data-start="198" data-end="240">Smart Weather Station – Project Overview</h1>
-Link to Project: [Smart Weather Station](https://github.com/users/VasuPadsumbia/projects/2)
+Link to Project: ["Smart Weather Station":https://github.com/users/VasuPadsumbia/projects/2]
 <h2 data-section-id="g3z195" data-start="242" data-end="268">Overview and Motivation</h2>
 <p data-start="270" data-end="801">The goal of this project is to design and build a compact, low‑power smart weather station using a <strong data-start="369" data-end="394">Raspberry&nbsp;Pi&nbsp;Zero&nbsp;2&nbsp;W</strong>. The station will gather environmental data (temperature, humidity, and atmospheric pressure) using a <strong data-start="497" data-end="514">BME280 sensor</strong> and publish it over Wi‑Fi to a cloud dashboard. By tailoring a Buildroot Linux system for this board, I gain hands‑on experience configuring kernels, device trees, cross‑compiling software, and integrating hardware peripherals — skills directly drawn from our embedded Linux coursework.</p>
 <p data-start="803" data-end="1257">The <strong data-start="807" data-end="832">Raspberry&nbsp;Pi&nbsp;Zero&nbsp;2&nbsp;W</strong> is an excellent platform for this project:<br data-start="875" data-end="878">
