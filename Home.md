@@ -81,7 +81,7 @@ build.sh, clean.sh, save_config.sh, runqemu.sh	Build, clean, save config, run in
 <p data-start="6111" data-end="6405">A detailed schedule, including sprint tasks and definitions of done, can be found on the <a data-start="6200" data-end="6222" class="cursor-pointer" rel="noopener">Schedule</a> wiki page.<br data-start="6233" data-end="6236">
 Sprint and task tracking is managed with the GitHub Projects board.<br data-start="6303" data-end="6306">
 All issues, blockers, and progress updates are maintained according to the course’s agile workflow.</p><!--EndFragment-->
-👉 [[https://github.com/users/VasuPadsumbia/projects/2|Project Schedule]]
+👉 [Project Schedule](https://github.com/users/VasuPadsumbia/projects/2)
 </body>
 </html>
 
