@@ -34,9 +34,8 @@ Although Yocto offers greater flexibility and a larger ecosystem (<a data-start=
 
 | Component               | Role                                  |
 |-------------------------|---------------------------------------|
-| Python 3                | Application language                  |
-| Flask                   | Local configuration and REST API      |
-| paho-mqtt               | Publish sensor data to cloud broker   |
+| C ++                    | Application language                  |
+| paho-mqtt               | Publish sensor data to mosquitto broker   |
 | Adafruit BME280         | Python library for BME280 sensor      |
 | systemd (future opt.)          | Manage startup and service supervision|
 | Prometheus client (future opt.)| Export metrics for monitoring         |
@@ -61,7 +60,7 @@ Everything is maintained in a single repository:
 
 | Folder / Script    | Purpose                                    |
 |--------------------|--------------------------------------------|
-| app/               | Python application and sensor drivers      |
+| app/               | C++ application and sensor drivers         |
 | base_external/     | Buildroot external tree for custom package |
 | buildroot/         | Buildroot source/config                    |
 | base_external/configs/           | Board defconfig and custom configs         |
